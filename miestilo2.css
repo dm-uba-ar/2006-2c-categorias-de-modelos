@@ -1,0 +1,42 @@
+
+
+p.titulo{font-family:times; font-size:200%; line-height:1.3cm;}
+#derecha{float:left; margin-left:10%; }
+
+#encabezado{margin-left:5%; width:88%;}
+#encabezado{background-color:silver ; padding-left:2cm;
+}
+
+#box {margin-left: 45%;border: inset; border-width: thin; width: 55%;
+margin-top:3em;
+}
+#box{
+    background-color: silver;
+    padding: 1em;
+  }
+#direccion{ margin-top:1em;}
+
+#cuerpo{ margin-left:25%;}
+
+#resaltado{ float:right; margin-top:-7%; border: 3px solid navy;
+padding:1em;}
+
+.floatright { float: right; 
+margin: 10px 15px 5px 5px;}
+
+ #navlist
+ {
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+#navlist li
+{
+background-image:url(arrow.gif);
+background-repeat: no-repeat;
+background-position: 10% .4em;
+padding-left: .6em;
+margin: 1em 0;
+}
+
